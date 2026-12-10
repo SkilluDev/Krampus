@@ -1,5 +1,39 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8908419777436714632
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e90aad017a85e93dbba9f63b3b600c0d, type: 3}
+  m_Name: OutlineComponent
+  m_EditorClassIdentifier: Assembly-CSharp::Shaders.OutlineComponent
+  active: 1
+  intensity:
+    m_OverrideState: 1
+    m_Value: 0.75
+  noiseIntensity:
+    m_OverrideState: 0
+    m_Value: 0.005
+  secondary:
+    m_OverrideState: 0
+    m_Value: 0.7
+  noiseScale:
+    m_OverrideState: 0
+    m_Value: 0.001
+  color:
+    m_OverrideState: 1
+    m_Value: {r: 0.8396226, g: 0.38416696, b: 0.38416696, a: 1}
+  thickness:
+    m_OverrideState: 0
+    m_Value: 1
+  depthSensitivity:
+    m_OverrideState: 0
+    m_Value: 10
 --- !u!114 &-8708810021894758024
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -460,6 +494,7 @@ MonoBehaviour:
   - {fileID: 6016590806053251834}
   - {fileID: -7306285392008220602}
   - {fileID: 6460477364424771212}
+  - {fileID: -8908419777436714632}
 --- !u!114 &1266540906252218883
 MonoBehaviour:
   m_ObjectHideFlags: 3
