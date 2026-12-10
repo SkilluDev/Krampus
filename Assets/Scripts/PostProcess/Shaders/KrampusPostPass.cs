@@ -40,13 +40,13 @@ namespace Shaders {
             m_material.SetFloat(PROP_POSTERIZE_LEVELS, posterize.levels.value);
 
             var outline = stack.GetComponent<OutlineComponent>();
-            m_material.SetFloat(PROP_OUTLINE_INTENSITY, outline.outlineIntensity.value);
-            m_material.SetFloat(PROP_OUTLINE_NOISE, outline.outlineNoiseIntensity.value);
-            m_material.SetFloat(PROP_OUTLINE_SECONDARY, outline.outlineSecondary.value);
-            m_material.SetFloat(PROP_OUTLINE_NOISE_SCALE, outline.outlineNoiseScale.value);
-            m_material.SetColor(PROP_OUTLINE_COLOR, outline.outlineColor.value);
-            m_material.SetFloat(PROP_OUTLINE_THICKNESS, outline.outlineThickness.value);
-            m_material.SetFloat(PROP_OUTLINE_DEPTH_SENSITIVITY, outline.outlineDepthSensitivity.value);
+            m_material.SetFloat(PROP_OUTLINE_INTENSITY, outline.intensity.value);
+            m_material.SetFloat(PROP_OUTLINE_NOISE, outline.noiseIntensity.value);
+            m_material.SetFloat(PROP_OUTLINE_SECONDARY, outline.secondary.value);
+            m_material.SetFloat(PROP_OUTLINE_NOISE_SCALE, outline.noiseScale.value);
+            m_material.SetColor(PROP_OUTLINE_COLOR, outline.color.value);
+            m_material.SetFloat(PROP_OUTLINE_THICKNESS, outline.thickness.value);
+            m_material.SetFloat(PROP_OUTLINE_DEPTH_SENSITIVITY, outline.depthSensitivity.value);
 
             var resourceData = frameData.Get<UniversalResourceData>();
             var source = resourceData.activeColorTexture;
