@@ -495,6 +495,7 @@ MonoBehaviour:
   - {fileID: -7306285392008220602}
   - {fileID: 6460477364424771212}
   - {fileID: -8908419777436714632}
+  - {fileID: 1853933695249568147}
 --- !u!114 &1266540906252218883
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -514,6 +515,28 @@ MonoBehaviour:
   tint:
     m_OverrideState: 0
     m_Value: 0
+--- !u!114 &1853933695249568147
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43103ae0f1acddbb4be8b35433a455d5, type: 3}
+  m_Name: PosterizeComponent
+  m_EditorClassIdentifier: Assembly-CSharp::Shaders.PosterizeComponent
+  active: 1
+  intensity:
+    m_OverrideState: 1
+    m_Value: 0.758
+  levels:
+    m_OverrideState: 0
+    m_Value: 32
+  gammaBoost:
+    m_OverrideState: 0
+    m_Value: 1.8
 --- !u!114 &3524159115576231420
 MonoBehaviour:
   m_ObjectHideFlags: 3
